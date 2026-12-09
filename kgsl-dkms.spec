@@ -1,5 +1,5 @@
 Name:           kgsl-dkms
-Version:        1.0.16
+Version:        2.0.2
 Release:        1%{?dist}
 Summary:        Qualcomm KGSL GPU kernel module (DKMS)
 License:        GPL-2.0-only
@@ -81,6 +81,9 @@ fi
 %{udevrulesdir}/50-kgsl.rules
 
 %changelog
+* Wed Dec 09 2026 Maintainers.pkg-rpm-kgsl <Maintainers.pkg-rpm-kgsl@qualcomm.com> - 2.0.2-1
+- New upstream release.
+
 * Fri Sep 25 2026 Maintainers.pkg-rpm-kgsl <Maintainers.pkg-rpm-kgsl@qualcomm.com> - 1.0.16-1
 - Update to upstream 1.0.16.
 
